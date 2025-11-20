@@ -1,0 +1,495 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family:'Raleway', sans-serif;
+}
+/* Brødtekst */
+body {
+
+    font-family: 'raleway', sans-serif; 
+    color: #333;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    width:100%;
+   
+    margin: 0 auto;
+    
+
+    }
+
+    /* Overskrifter */
+
+    h1, h2, h3, h4, h5, h6 {
+         font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 0.5em;
+}
+
+img{
+    max-width:100%; 
+}
+
+
+
+/* Navigation på underside Om MindSpace */
+
+#logo { 
+    height: 80px;
+    width: auto; 
+    }
+
+
+
+/*Main*/
+
+
+main{
+    max-width: 800px;   
+    margin: 4em auto;    
+    padding: 0 1.5em;   
+
+    }
+
+    /* Luft mellem overskrifterne på Om MindSpace-siden */
+    main h1 {
+        margin-top: 3em;
+        margin-bottom: 1em;
+        text-align: center; 
+
+}
+
+
+
+
+
+section{
+    margin-bottom: 3em;
+}
+
+/* kontakt-tekst på kontakt-siden */
+.kontakt-tekst {
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 1.5em;
+    max-width: 600px;
+    margin: 2em auto;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+/* Overskrift på kontaktsiden */
+.kontakt-side h1 {
+    text-align: center;   /* Centrerer overskriften */
+    margin-top: 2em;      /* Flytter overskriften lidt ned fra toppen */
+    margin-bottom: 1em;   /* Luft under overskriften */
+}
+
+/* Kontaktformular */
+.kontakt-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 2em auto;
+    gap: 1em;
+}
+
+.kontakt-form input,
+.kontakt-form textarea {
+    padding: 1em;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1.2rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.kontakt-form button {
+    width: 200px;
+    align-self: center;
+}
+
+/* nyhedsbrev form */
+.kontakt-form2 {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 2em auto;
+    gap: 1em;
+}
+
+.kontakt-form input,
+.kontakt-form textarea {
+    padding: 1em;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1.2rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.kontakt-form button {
+    width: 200px;
+    align-self: center;
+}
+
+
+
+
+
+
+
+
+/* Knappernes container */
+.button-container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    /* Centrerer knapperne horisontalt */
+    gap: 20px; /* Afstand mellem knapper */
+    margin-top: 2em; /* Luft ned fra hero-billedet */
+}
+
+/* Fælles styling for alle knapper */
+.btn {
+    display: inline-block;
+    width: 400px;    /* Samme bredde på alle knapper */
+    height: 60px;    /* Samme højde på alle knapper */
+    line-height: 60px; /* Centrerer teksten lodret */
+    font-weight: 700; /* Gør tekst federe */
+    text-align: center; /* Centrerer teksten horisontalt */
+    color: #333;
+    text-decoration: none;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    transition: background-color 0.3s, transform 0.2s;
+
+}
+
+/* Knap 1 */
+.btn1 {
+    background-color: #9FADB8; 
+}
+.btn1:hover {
+    background-color: #a59284; 
+    color: #fff; 
+    transform: scale(1.05); 
+    box-shadow: 0 6px 8px rgba(0,0,0,0.2);
+}
+
+/* Knap 2 */
+.btn2 {
+    background-color: #F6DACF; 
+}
+.btn2:hover {
+    background-color: #a1afb8; /* Mørkere gråblå */
+    color: #fff;
+    transform: scale(1.05);
+    box-shadow: 0 6px 8px rgba(0,0,0,0.2);
+}
+
+/* Knap 3 */
+.btn3 {
+    background-color: #E8DCC3; 
+}
+.btn3:hover {
+    background-color: #333333; /* Næsten sort for høj kontrast */
+    color: #fff;
+    transform: scale(1.05);
+    box-shadow: 0 6px 8px rgba(0,0,0,0.2);
+}
+
+/*NYE KNAPPER*/
+
+.card-section {
+    display: flex;           
+    justify-content: center;
+}
+
+.card-container {
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    margin-top: 4em;
+    margin-bottom: 5em;
+
+}
+
+.card {
+    display: inline-block;
+    width: 400px;
+    height: 90px;
+    line-height: 90px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    background-color:#a1afb8;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: 700; /* Gør tekst federe */ 
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Hover-effekt på kasser */
+.card:hover {
+    background-color: #333333; /* Mørkere farve ved hover */
+    color: #fff;
+    transform: scale(1.05);    /* Lidt større ved hover */
+    box-shadow: 0 6px 8px rgba(0,0,0,0.2); /* Skaber skygge */
+}
+
+
+/*Desktop version*/
+@media screen and (min-width: 769px){
+    #bars{
+        display: none;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+    }
+
+
+    section:nth-of-type(1) div{
+        width: 50%;
+    }
+
+    section:nth-of-type(1) img{
+        width: 50%;
+        display: block;
+    margin: 0 auto; /* centrerer billedet */
+
+    }
+
+
+
+}
+
+/* Hero-sektion */
+.hero {
+    display: flex;
+    flex-direction: column; /* sørger for at billede og knapper ligger under hinanden */
+    align-items: center;
+    text-align: center;
+    margin-top: 1em;
+    margin-bottom: 2em;
+}
+
+.hero-banner {
+    width: 80%;
+    max-width: 1000px;
+    display: block;
+    margin-bottom: 0auto 2emauto; /* afstand ned til knapperne */
+}
+
+   /* Billede af to mennesker der konverserer*/
+.hero img.hero-image {
+    width: 80%;             /* Responsivt billede */
+    max-width: 600px;       /* Begrænser størrelse på store skærme */
+    margin-top: 2em;        /* Luft mellem knapper og billede */
+    border-radius: 10px;    /* Blød kant for flot design */
+    }
+
+       /* Billede af hovede og hjerte*/
+
+       .brain-heart-image {
+        width: 80%;
+        max-width: 400px;
+        display: block;
+        margin: 5em auto; 
+        }
+
+        /* Kun for kontaktsiden */
+body.kontakt-side {
+    background-image: url("../img/skies7.jpg");
+    background-size: cover;          
+    background-repeat: no-repeat;    
+    background-position: center;    
+    min-height: 100vh;             
+    
+}
+
+    
+ /* sky med tekst */
+ .sky-med-tekst {
+      width: 100%;
+        max-width: 800px;
+        display: block;
+        margin: 1em auto; 
+        margin-bottom: 0auto 4emauto;
+    }
+
+    .kontakt-tekst {
+        text-align: left; 
+        font-size: 1.2rem;
+        line-height: 1.6;
+        }
+
+        .kontakt-os-tekst {
+    margin-top: 100px; 
+    margin-left: 30px; 
+    line-height: 1.6;
+}
+
+
+
+
+
+
+
+/*nav-bar*/
+nav.bar {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #DECDBF;
+    padding: 1em 2em;
+    width: inherit;
+    }
+    
+
+
+
+
+.nyhedsbrev {
+    background-color: #DECDBF; 
+    padding:3em 1em;
+    text-align: center; 
+    border-radius: 10px;
+    margin: 3em auto;
+    max-width: 800px;
+
+}
+
+.nyhedsbrev h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 1em;
+}
+
+
+
+
+
+
+/* HEADER - styling */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em 2em;
+    background-color: #DECDBF;
+    width: 100%;
+    box-sizing: border-box;
+    
+}
+
+/* FOOTER - styling */
+footer {
+    display: flex;
+    justify-content: center;   
+    align-items: center;     
+    background-color: #DECDBF;
+    padding: 0.8em 2em;       
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer-content p {
+    margin: 0;               
+    font-size: 1rem;          
+    line-height: 1.3;   
+}
+
+ /*links*/
+
+    .nav-links  {
+        display:flex;
+        list-style:none;
+        gap: 1.5em;
+        margin: 0;
+        padding:0;
+        align-items: center;
+
+        }
+
+
+    .nav-links a  {
+           text-decoration: none;
+        color: #333;
+        font-weight: 600;
+        font-size: 1.5rem;
+}
+
+
+        .nav-links a:hover  {
+        color: #E6EDF0;
+
+    }
+
+
+
+
+/* Hamburger menu - skjult på desktop */
+#bars {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+/* --- MOBIL --- */
+@media (max-width: 480px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap; /* gør at links går ned hvis de ikke passer */
+        padding: 0.5em 1em;
+    }
+
+   #logo {
+    max-width: 190px;
+    height: auto;
+    margin-left: 0;
+    align-self: flex-start;
+  
+     }
+
+
+    #bars {
+        display: block;
+    }
+
+    .nav-links {
+        display: none; /* skjult som default */
+        flex-direction: column;
+        width: 100%;
+        margin-top: 0.5em;
+        gap: 1em;
+    }
+
+    .nav-links a {
+        margin: 0;
+        padding: 0.5em 0;
+        font-size: 1.1rem;
+    }
+
+    /* Når menuen er åben */
+    .nav-links.show {
+        display: flex;
+    }
+
+ 
+}
+
+
+    
+
+
+
